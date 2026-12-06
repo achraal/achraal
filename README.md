@@ -73,9 +73,11 @@ While my core focus is on data engineering and exploring LLM architectures, I be
   <img width="12" />
   <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/gemini-color.png" height="60" alt="gemini logo"  />
   <img width="5" />
-  <img src="https://images.ctfassets.net/ooa29xqb8tix/304Tlb60pUSlhG8CMC5gUf/4bc2717aad54e15dd68d275520eb06d8/claude-code.svg" height="80" alt="claude code logo"  />
+  <img src="https://images.ctfassets.net/ooa29xqb8tix/304Tlb60pUSlhG8CMC5gUf/4bc2717aad54e15dd68d275520eb06d8/claude-code.svg" height="80" alt="claude code logo"  /> 
   <img width="5" />
   <img src="https://micronaut.io/micronaut-assets/main-site/objectcomputing/download-file/5208-micronaut_stacked_black.png" height="60" alt="micronaut logo"  />
+  <img width="12" />
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/atlassian-confluence-icon.png" height="60" alt="confluence logo"  />
   <img width="12" />
   <img src="https://static.cdnlogo.com/logos/m/66/minio.svg" height="60" alt="minio logo"  />
   <img width="12" />
