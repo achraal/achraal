@@ -25,6 +25,12 @@ While my core focus is on data engineering and exploring LLM architectures, I be
   <img width="12" />
   <img src="https://mkp-products.obs.ru-moscow-1.hc.sbercloud.ru/c1aa07bf-8a35-473a-ac9b-ba16f7b0b1e6%2Flogo" height="60" alt="bge-m3 logo"  />
   <img width="12" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Keycloak_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" height="60" alt="keycloak logo"  />
+  <img width="12" />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/OpenID_logo.svg/1280px-OpenID_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="OIDC logo"  />
+  <img width="12" />
+  <!-- <img src="" height="60" alt=" logo"  />
+  <img width="12" /> -->
   <img src="https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png" height="60" alt="httpx logo"  />
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/IBM_granite_2_cubes_logo.svg/960px-IBM_granite_2_cubes_logo.svg.png" height="60" alt="granite logo"  />
