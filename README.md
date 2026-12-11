@@ -1,19 +1,68 @@
-# Hi there, I'm AIT LAHCEN Achraf ! 👋
+<div align="center">
 
-**5th-Year Computer Engineering Student (MIAGE/DSI) | Data, AI & ERP Specialist**
+# Hi there, I'm AIT LAHCEN Achraf 👋
 
-I am a final-year Computer Engineering student at EMSI Casablanca, deeply passionate about the convergence of Data Science, Artificial Intelligence, and Enterprise Information Systems. My core focus lies in integrating intelligent AI models (local LLMs, RAG, Computer Vision), engineering robust data pipelines, and performing rigorous statistical data analysis (PCA, AFC). I love taking complex business problems and turning them into secure, data-driven enterprise solutions backed by strong ERP and IT governance principles.
+**Final-Year Computer Engineering Student (MIAGE / DSI) @ EMSI Casablanca**  
+**Enterprise Systems (ERP) • Agentic AI & RAG • Full-Stack & Cloud Engineering**
 
-### 🌟 Beyond the Screen
+<!-- Remplace les liens ci-dessous par tes vrais profils -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-ait-lahcen-b35aa0197)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:achrafbenagri28@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achraal?tab=repositories)
 
-While my core focus is on data engineering and exploring LLM architectures, I believe in a strong work-life balance. Here’s what I enjoy outside of tech:
-
-- 🥋 **Sports:** I stay active by playing soccer with friends and training Calisthenics.
-- 📺 **Anime & Manga:** I'm a huge shonen enthusiast! Always up for a debate about the latest *One Piece* chapters, *Jujutsu Kaisen* plotlines, *Bleach: Thousand-Year Blood War*, *Demon Slayer*, or classic *Naruto Shippuden* arcs.
-- 🌍 **Lifelong Learner:** Beyond computer science, I have a deep curiosity for general knowledge and scientific discoveries. I also have a strong passion for linguistics and learning new languages to connect with different cultures.
+</div>
 
 ---
 
+### 👨‍💻 About Me
+
+I design and build **production-oriented software that bridges Enterprise Information Systems and Applied AI**. From architecting **local LLM / RAG pipelines and MCP-powered agents** to integrating **ERP ecosystems** and **scalable Full-Stack & Mobile applications**, I focus on turning complex business workflows into reliable, secure, and data-driven solutions.
+
+---
+
+### 🎯 Core Expertise
+
+- **🏢 ERP, MIAGE & Enterprise Information Systems**  
+  Aligning software architecture with business processes, IT governance, and decision support (`SAP`, `Odoo`, `Microsoft Dynamics 365`, `UML`, `Power BI`, `PCA / AFC Statistical Analysis`).
+
+- **🧠 Generative AI, RAG & Agentic Workflows**  
+  Building multi-agent architectures, document intelligence pipelines, and local/hybrid LLM systems (`LangGraph`, `LangChain`, `CrewAI`, `MCP`, `Ollama`, `Qwen`, `BGE-M3`, `Docling`, `Qdrant`, `Chroma`).
+
+- **⚙️ Full-Stack, Mobile & DevOps Engineering**  
+  Delivering end-to-end APIs, cross-platform apps, identity management, and containerized deployments (`FastAPI`, `Spring Boot`, `Next.js`, `React`, `Flutter`, `PostgreSQL`, `Supabase`, `Keycloak / OIDC`, `Docker`, `Kubernetes`).
+
+---
+
+### 🚀 Featured Projects
+
+> *Remplace ces 3 exemples par tes projets publics phares et leurs liens GitHub :*
+
+| Project | Focus | Tech Stack |
+| :--- | :--- | :--- |
+| **[Project 1 — Agentic RAG / MCP Platform](https://github.com/YOUR_GITHUB_USERNAME/repo-1)** | Multi-agent RAG assistant with document parsing, vector search & tool integration | `FastAPI` `LangGraph` `MCP` `Qdrant` `Ollama` |
+| **[Project 2 — ERP & Enterprise Analytics](https://github.com/YOUR_GITHUB_USERNAME/repo-2)** | Business workflow automation, RBAC security & executive KPI dashboards | `Odoo / SAP` `PostgreSQL` `Keycloak` `Power BI` |
+| **[Project 3 — Full-Stack & Mobile App](https://github.com/YOUR_GITHUB_USERNAME/repo-3)** | Cross-platform application backed by a containerized REST/GraphQL API | `Flutter` `Riverpod` `FastAPI / Supabase` `Docker` |
+
+---
+
+### 📊 GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+---
+
+### 🌟 Beyond the Screen
+
+Great engineering is fueled by curiosity and balance. Outside of code, you’ll find me:
+
+- ⚽ **Sports & Discipline:** Playing **soccer** with friends and training **calisthenics**.
+- 📺 **Anime & Manga:** Huge shonen enthusiast — always down to debate *One Piece*, *Jujutsu Kaisen*, *Bleach: Thousand-Year Blood War*, *Demon Slayer*, or *Naruto Shippuden*.
+- 🌍 **Lifelong Learner:** Curious about **science, general knowledge, and linguistics**, with a strong interest in learning new languages to connect across cultures.
+
+---
 
 <p align="center">
   <i>"The best way to predict the future is to invent it."</i><br>
