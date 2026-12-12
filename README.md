@@ -1,73 +1,100 @@
 <div align="center">
 
-# Hi there, I'm AIT LAHCEN Achraf 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,100:1E3A8A&text=Achraf%20AIT%20LAHCEN&fontColor=F8FAFC&fontSize=42&fontAlignY=42&desc=Enterprise%20Systems%20%C2%B7%20Agentic%20AI%20%26%20RAG%20%C2%B7%20Full-Stack%20%26%20Cloud&descAlignY=66&descSize=15&descColor=38BDF8" alt="Achraf AIT LAHCEN" width="100%" />
 
-**Final-Year Computer Engineering Student (MIAGE / DSI) @ EMSI Casablanca**  
-**Enterprise Systems (ERP) • Agentic AI & RAG • Full-Stack & Cloud Engineering**
-
-<!-- Remplace les liens ci-dessous par tes vrais profils -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-ait-lahcen-b35aa0197)
+
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:achrafbenagri28@gmail.com)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achraal?tab=repositories)
 
+<br/>
+
 </div>
 
----
+<br/>
 
-### 👨‍💻 About Me
+## About
 
-I design and build **production-oriented software that bridges Enterprise Information Systems and Applied AI**. From architecting **local LLM / RAG pipelines and MCP-powered agents** to integrating **ERP ecosystems** and **scalable Full-Stack & Mobile applications**, I focus on turning complex business workflows into reliable, secure, and data-driven solutions.
+Final-year Computer Engineering student (MIAGE / DSI) at **EMSI Casablanca**.
 
----
+I design and build **production-oriented software that bridges Enterprise Information Systems and Applied AI**: local LLM / RAG pipelines, MCP-powered agents, ERP integration, and scalable full-stack and mobile applications. My focus is turning complex business workflows into reliable, secure and data-driven solutions.
 
-### 🎯 Core Expertise
+| | |
+| :--- | :--- |
+| **Currently** | Agentic RAG pipelines, event-driven microservices, document intelligence |
+| **Looking for** | Final-year internship (PFE 2027) in AI engineering and enterprise systems |
+| **Based in** | Casablanca, Morocco |
+| **Languages** | French, English, Arabic |
 
-- **🏢 ERP, MIAGE & Enterprise Information Systems**  
-  Aligning software architecture with business processes, IT governance, and decision support (`SAP`, `Odoo`, `Microsoft Dynamics 365`, `UML`, `Power BI`, `PCA / AFC Statistical Analysis`).
+<br/>
 
-- **🧠 Generative AI, RAG & Agentic Workflows**  
-  Building multi-agent architectures, document intelligence pipelines, and local/hybrid LLM systems (`LangGraph`, `LangChain`, `CrewAI`, `MCP`, `Ollama`, `Qwen`, `BGE-M3`, `Docling`, `Qdrant`, `Chroma`).
+## Expertise
 
-- **⚙️ Full-Stack, Mobile & DevOps Engineering**  
-  Delivering end-to-end APIs, cross-platform apps, identity management, and containerized deployments (`FastAPI`, `Spring Boot`, `Next.js`, `React`, `Flutter`, `PostgreSQL`, `Supabase`, `Keycloak / OIDC`, `Docker`, `Kubernetes`).
+<table>
+<tr>
+<td width="33%" valign="top">
 
----
+**Enterprise Information Systems**
 
-### 🚀 Featured Projects
+Aligning software architecture with business processes, IT governance and decision support.
 
-> *Remplace ces 3 exemples par tes projets publics phares et leurs liens GitHub :*
+`SAP` `Odoo` `Dynamics 365` `UML` `Power BI` `PCA / AFC`
 
-| Project | Focus | Tech Stack |
-| :--- | :--- | :--- |
-| **[Project 1 — Agentic RAG / MCP Platform](https://github.com/YOUR_GITHUB_USERNAME/repo-1)** | Multi-agent RAG assistant with document parsing, vector search & tool integration | `FastAPI` `LangGraph` `MCP` `Qdrant` `Ollama` |
-| **[Project 2 — ERP & Enterprise Analytics](https://github.com/YOUR_GITHUB_USERNAME/repo-2)** | Business workflow automation, RBAC security & executive KPI dashboards | `Odoo / SAP` `PostgreSQL` `Keycloak` `Power BI` |
-| **[Project 3 — Full-Stack & Mobile App](https://github.com/YOUR_GITHUB_USERNAME/repo-3)** | Cross-platform application backed by a containerized REST/GraphQL API | `Flutter` `Riverpod` `FastAPI / Supabase` `Docker` |
+</td>
+<td width="33%" valign="top">
 
----
+**Generative AI and Agents**
 
-### 📊 GitHub Overview
+Multi-agent architectures, document intelligence pipelines and local / hybrid LLM systems.
+
+`LangGraph` `LangChain` `CrewAI` `MCP` `Ollama` `Qwen` `BGE-M3` `Docling` `Qdrant` `Chroma`
+
+</td>
+<td width="33%" valign="top">
+
+**Full-Stack and DevOps**
+
+End-to-end APIs, cross-platform apps, identity management and containerized deployments.
+
+`FastAPI` `Spring Boot` `Next.js` `React` `Flutter` `PostgreSQL` `Supabase` `Keycloak` `Docker` `Kubernetes`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+
+
+## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=achraal&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achraal&layout=compact&theme=transparent&title_color=38BDF8&text_color=94A3B8&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=achraal&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&currStreakNum=94A3B8&sideNums=94A3B8&dates=64748B" alt="Contribution streak" />
+
 </div>
 
----
+<br/>
 
-### 🌟 Beyond the Screen
+## Beyond the Screen
 
-Great engineering is fueled by curiosity and balance. Outside of code, you’ll find me:
+- **Sport:** soccer with friends and calisthenics training.
+- **Anime and manga:** shonen enthusiast (One Piece, Jujutsu Kaisen, Bleach: Thousand-Year Blood War, Demon Slayer, Naruto Shippuden).
+- **Learning:** science, general knowledge and linguistics, with a strong interest in learning new languages.
 
-- ⚽ **Sports & Discipline:** Playing **soccer** with friends and training **calisthenics**.
-- 📺 **Anime & Manga:** Huge shonen enthusiast — always down to debate *One Piece*, *Jujutsu Kaisen*, *Bleach: Thousand-Year Blood War*, *Demon Slayer*, or *Naruto Shippuden*.
-- 🌍 **Lifelong Learner:** Curious about **science, general knowledge, and linguistics**, with a strong interest in learning new languages to connect across cultures.
+<br/>
 
----
+<div align="center">
 
-<p align="center">
-  <i>"The best way to predict the future is to invent it."</i><br>
-  — <b>Alan Kay</b>
-</p>
+<i>"The best way to predict the future is to invent it."</i> &nbsp;·&nbsp; Alan Kay
+
+</div>
+
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=80&section=footer" width="100%" /> </div>
 
 <div align="center">
   <img src="https://i.logos-download.com/114230/31110-a45dfa1ab82fc985b56eec1578d61844.png/Qwen_Logo_full.png?dl" height="60" alt="qwen logo"  />
