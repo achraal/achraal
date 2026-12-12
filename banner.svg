@@ -1,0 +1,77 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(90) scale(180 320)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 200) rotate(90) scale(140 260)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="name-grad" x1="68" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="70%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.8" />
+    </linearGradient>
+
+    <pattern id="tech-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#bg-grad)" />
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#tech-grid)" />
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#glow-blue)" />
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#glow-emerald)" />
+  <rect x="1" y="1" width="1198" height="238" rx="16" stroke="url(#border-grad)" stroke-width="1.5" />
+
+  <g opacity="0.55">
+    <line x1="870" y1="55" x2="965" y2="95" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
+    <line x1="965" y1="95" x2="1080" y2="65" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
+    <line x1="965" y1="95" x2="925" y2="165" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
+    <line x1="965" y1="95" x2="1065" y2="155" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.35" />
+    <line x1="925" y1="165" x2="1065" y2="155" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" />
+    <line x1="1080" y1="65" x2="1135" y2="120" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" />
+    <line x1="1065" y1="155" x2="1135" y2="120" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.25" />
+
+    <circle cx="870" cy="55" r="4" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
+    <circle cx="1080" cy="65" r="4.5" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
+    <circle cx="925" cy="165" r="4" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
+    <circle cx="1065" cy="155" r="5" fill="#0F172A" stroke="#10B981" stroke-width="2" />
+    <circle cx="1135" cy="120" r="3.5" fill="#38BDF8" fill-opacity="0.7" />
+
+    <circle cx="965" cy="95" r="14" fill="#38BDF8" fill-opacity="0.12">
+      <animate attributeName="r" values="11;17;11" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.2;0.05;0.2" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="965" cy="95" r="6" fill="#38BDF8" />
+  </g>
+
+  <rect x="44" y="46" width="4" height="148" rx="2" fill="#38BDF8" />
+
+  <rect x="68" y="46" width="305" height="26" rx="13" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+  <circle cx="84" cy="59" r="4" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="97" y="63" fill="#A7F3D0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="0.4">OPEN TO PFE INTERNSHIP • FEB 2027</text>
+
+  <text x="68" y="122" fill="url(#name-grad)" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="42" font-weight="bold" letter-spacing="-0.5">Achraf AIT LAHCEN</text>
+
+  <text x="68" y="156" fill="#38BDF8" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="0.3">Enterprise Systems (ERP)  •  Agentic AI &amp; RAG  •  Full-Stack &amp; Cloud</text>
+
+  <text x="68" y="188" fill="#94A3B8" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="normal">Final-Year Computer &amp; Network Engineering Student (MIAGE / DSI) @ EMSI Casablanca</text>
+</svg>
