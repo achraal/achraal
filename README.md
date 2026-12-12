@@ -4,8 +4,6 @@
   <img src="./banner.svg" alt="Achraf AIT LAHCEN" width="100%" />
 </div>
 
-
-
 <br/>
 
 <a href="https://www.linkedin.com/in/achraf-ait-lahcen-b35aa0197"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -22,24 +20,9 @@ Final-year Computer Engineering student (MIAGE / DSI) at **EMSI Casablanca**.
 
 I design and build **production-oriented software that bridges Enterprise Information Systems and Applied AI**: local LLM / RAG pipelines, MCP-powered agents, ERP integration, and scalable full-stack and mobile applications. My focus is turning complex business workflows into reliable, secure and data-driven solutions.
 
-<table>
-<tr>
-<td width="160"><b>Currently</b></td>
-<td>Agentic RAG pipelines, event-driven microservices, document intelligence</td>
-</tr>
-<tr>
-<td width="160"><b>Looking for</b></td>
-<td>Final-year internship (PFE 2027) in AI engineering and enterprise systems</td>
-</tr>
-<tr>
-<td width="160"><b>Based in</b></td>
-<td>Casablanca, Morocco</td>
-</tr>
-<tr>
-<td width="160"><b>Languages</b></td>
-<td>French, English, Arabic</td>
-</tr>
-</table>
+- **Currently:** Agentic RAG pipelines, event-driven microservices, document intelligence
+- **Based in:** Casablanca, Morocco
+- **Languages:** French, English, Arabic, Spanish
 
 <br/>
 
@@ -103,8 +86,6 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
 <div align="center">
 
 <i>"The best way to predict the future is to invent it."</i> &nbsp;·&nbsp; Alan Kay
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=80&section=footer" width="100%" alt="" />
 
@@ -230,7 +211,7 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/PyTorch_logo_icon.svg/960px-PyTorch_logo_icon.svg.png?20200318225611" height="60" alt="pytorch logo"  />
   <img width="12" />
-  <img src="https://apache.org/logos/res/superset/superset-2_highres.png" height="60" alt="Apache Superset logo"  />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Superset_logo.svg/3840px-Superset_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="Apache Superset logo"  />
   <img width="12" />
   <img src="https://static.cdnlogo.com/logos/r/24/rabbitmq_thumb.png" height="60" alt="RabbitMQ logo"  />
   <img width="12" />
@@ -561,7 +542,7 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/UML_logo.svg/1280px-UML_logo.svg.png" height="60" alt="uml logo"  />
   <img width="12" />
-  <img src="https://www.checkops.com/content/images/2024/10/testcafe-logo-6161D2C53D-seeklogo.com.png" height="60" alt="testcafe logo"  />
+  <img src="https://images.seeklogo.com/logo-png/44/2/testcafe-logo-png_seeklogo-441817.png" height="60" alt="testcafe logo"  />
   <img width="12" />
   <img src="https://cdn2.steamgriddb.com/logo_thumb/a993ccc69d392bfded3ccd802b9268fc.png" height="60" alt="notepad++ logo"  />
   <img width="12" />
