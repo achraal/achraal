@@ -1,10 +1,9 @@
 <div align="center">
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=95&lines=Hi%2C+I'm+Achraf+AIT+LAHCEN+%F0%9F%91%8B;Enterprise+Systems+%7C+Agentic+AI+%26+RAG+%7C+Full-Stack+%26+Cloud" alt="Achraf AIT LAHCEN" />
-  </a>
+  <img src="./banner.svg" alt="Achraf AIT LAHCEN" width="100%" />
 </div>
+
 
 
 <br/>
