@@ -1,77 +1,165 @@
-<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Achraf AIT LAHCEN</title>
+  <desc id="d">Enterprise Systems, Agentic AI and RAG, Full-Stack and Cloud. Final-year Computer and Network Engineering student at EMSI Casablanca.</desc>
+
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E293B" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070B14" />
+      <stop offset="0.55" stop-color="#0F172A" />
+      <stop offset="1" stop-color="#16233F" />
     </linearGradient>
 
-    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(90) scale(180 320)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 112) rotate(90) scale(190 340)">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 200) rotate(90) scale(140 260)">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    <radialGradient id="glow-green" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 230) rotate(90) scale(130 300)">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#10B981" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="name-grad" x1="68" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFC" />
-      <stop offset="70%" stop-color="#E2E8F0" />
-      <stop offset="100%" stop-color="#38BDF8" />
+    <linearGradient id="name" x1="68" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" />
+      <stop offset="0.65" stop-color="#E2E8F0" />
+      <stop offset="1" stop-color="#7DD3FC" />
     </linearGradient>
 
-    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#334155" stop-opacity="0.8" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#334155" stop-opacity="0.8" />
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#334155" stop-opacity="0.9" />
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#334155" stop-opacity="0.9" />
     </linearGradient>
 
-    <pattern id="tech-grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    <linearGradient id="accent" x1="0" y1="46" x2="0" y2="194" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" />
+      <stop offset="1" stop-color="#10B981" />
+    </linearGradient>
+
+    <linearGradient id="divider" x1="68" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="topline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="grid-fade" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+
+    <mask id="grid-mask">
+      <rect width="1200" height="240" fill="url(#grid-fade)" />
+    </mask>
+
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1" />
     </pattern>
+
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="238" rx="16" />
+    </clipPath>
+
+    <path id="e1" d="M850 62L990 112" />
+    <path id="e2" d="M990 112L1100 64" />
+    <path id="e3" d="M990 112L1112 172" />
+    <path id="e4" d="M874 178L990 112" />
   </defs>
 
-  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#bg-grad)" />
-  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#tech-grid)" />
-  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#glow-blue)" />
-  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#glow-emerald)" />
-  <rect x="1" y="1" width="1198" height="238" rx="16" stroke="url(#border-grad)" stroke-width="1.5" />
+  <g clip-path="url(#card)">
+    <rect width="1200" height="240" fill="url(#bg)" />
+    <rect width="1200" height="240" fill="url(#grid)" mask="url(#grid-mask)" />
+    <rect width="1200" height="240" fill="url(#glow-blue)" />
+    <rect width="1200" height="240" fill="url(#glow-green)" />
+    <rect x="0" y="1" width="1200" height="1.5" fill="url(#topline)" />
+  </g>
+  <rect x="1" y="1" width="1198" height="238" rx="16" stroke="url(#border)" stroke-width="1.5" />
 
-  <g opacity="0.55">
-    <line x1="870" y1="55" x2="965" y2="95" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
-    <line x1="965" y1="95" x2="1080" y2="65" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
-    <line x1="965" y1="95" x2="925" y2="165" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.35" />
-    <line x1="965" y1="95" x2="1065" y2="155" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.35" />
-    <line x1="925" y1="165" x2="1065" y2="155" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" />
-    <line x1="1080" y1="65" x2="1135" y2="120" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.25" />
-    <line x1="1065" y1="155" x2="1135" y2="120" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.25" />
+  <!-- Network graph -->
+  <g>
+    <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2">
+      <line x1="850" y1="62" x2="874" y2="178" />
+      <line x1="1100" y1="64" x2="1112" y2="172" />
+      <line x1="1100" y1="64" x2="1164" y2="118" />
+      <line x1="1112" y1="172" x2="1164" y2="118" />
+    </g>
+    <g stroke-width="1.4" stroke-opacity="0.55">
+      <use xlink:href="#e1" href="#e1" stroke="#38BDF8" />
+      <use xlink:href="#e2" href="#e2" stroke="#38BDF8" />
+      <use xlink:href="#e3" href="#e3" stroke="#10B981" />
+      <use xlink:href="#e4" href="#e4" stroke="#38BDF8" />
+    </g>
 
-    <circle cx="870" cy="55" r="4" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
-    <circle cx="1080" cy="65" r="4.5" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
-    <circle cx="925" cy="165" r="4" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
-    <circle cx="1065" cy="155" r="5" fill="#0F172A" stroke="#10B981" stroke-width="2" />
-    <circle cx="1135" cy="120" r="3.5" fill="#38BDF8" fill-opacity="0.7" />
-
-    <circle cx="965" cy="95" r="14" fill="#38BDF8" fill-opacity="0.12">
-      <animate attributeName="r" values="11;17;11" dur="3.5s" repeatCount="indefinite" />
-      <animate attributeName="fill-opacity" values="0.2;0.05;0.2" dur="3.5s" repeatCount="indefinite" />
+    <circle r="2.6" fill="#7DD3FC">
+      <animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath xlink:href="#e1" href="#e1" /></animateMotion>
     </circle>
-    <circle cx="965" cy="95" r="6" fill="#38BDF8" />
+    <circle r="2.6" fill="#7DD3FC">
+      <animateMotion dur="2.2s" repeatCount="indefinite" begin="0.6s"><mpath xlink:href="#e2" href="#e2" /></animateMotion>
+    </circle>
+    <circle r="2.6" fill="#6EE7B7">
+      <animateMotion dur="2.8s" repeatCount="indefinite" begin="1.1s"><mpath xlink:href="#e3" href="#e3" /></animateMotion>
+    </circle>
+    <circle r="2.6" fill="#7DD3FC">
+      <animateMotion dur="2.4s" repeatCount="indefinite" begin="1.6s"><mpath xlink:href="#e4" href="#e4" /></animateMotion>
+    </circle>
+
+    <!-- Hub -->
+    <circle cx="990" cy="112" r="26" fill="#38BDF8" fill-opacity="0.18" filter="url(#soft)">
+      <animate attributeName="r" values="22;30;22" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.28;0.08;0.28" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="990" cy="112" r="19" fill="#0B1220" stroke="#38BDF8" stroke-width="1.8" />
+    <circle cx="990" cy="112" r="26" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 5" />
+    <text x="990" y="115.5" text-anchor="middle" fill="#E0F2FE" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="bold" letter-spacing="0.5">LLM</text>
+
+    <!-- Satellite nodes -->
+    <g fill="#0B1220" stroke-width="1.8">
+      <circle cx="850" cy="62" r="7" stroke="#38BDF8" />
+      <circle cx="874" cy="178" r="7" stroke="#38BDF8" />
+      <circle cx="1100" cy="64" r="7" stroke="#38BDF8" />
+      <circle cx="1112" cy="172" r="7" stroke="#10B981" />
+    </g>
+    <circle cx="1164" cy="118" r="3.5" fill="#38BDF8" fill-opacity="0.75" />
+
+    <g fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="10.5" letter-spacing="1" text-anchor="middle">
+      <text x="850" y="44">RAG</text>
+      <text x="874" y="202">ERP</text>
+      <text x="1100" y="46">API</text>
+      <text x="1112" y="196">CLOUD</text>
+    </g>
   </g>
 
-  <rect x="44" y="46" width="4" height="148" rx="2" fill="#38BDF8" />
+  <!-- Accent bar -->
+  <rect x="42" y="46" width="4" height="148" rx="2" fill="url(#accent)" />
 
-  <rect x="68" y="46" width="305" height="26" rx="13" fill="#0F172A" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
-  <circle cx="84" cy="59" r="4" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  <!-- Status pill -->
+  <rect x="68" y="44" width="300" height="28" rx="14" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" />
+  <circle cx="86" cy="58" r="8" fill="#10B981" fill-opacity="0.25" filter="url(#soft)">
+    <animate attributeName="fill-opacity" values="0.5;0.1;0.5" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="97" y="63" fill="#A7F3D0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="11.5" font-weight="bold" letter-spacing="0.4">OPEN TO PFE INTERNSHIP • FEB 2027</text>
+  <circle cx="86" cy="58" r="3.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="100" y="62" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="bold" letter-spacing="0.6">OPEN TO PFE INTERNSHIP  |  FEB 2027</text>
 
-  <text x="68" y="122" fill="url(#name-grad)" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="42" font-weight="bold" letter-spacing="-0.5">Achraf AIT LAHCEN</text>
+  <!-- Name -->
+  <text x="68" y="126" fill="url(#name)" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Achraf AIT LAHCEN</text>
 
-  <text x="68" y="156" fill="#38BDF8" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="0.3">Enterprise Systems (ERP)  •  Agentic AI &amp; RAG  •  Full-Stack &amp; Cloud</text>
+  <!-- Specialties -->
+  <text x="68" y="158" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15.5" font-weight="bold" letter-spacing="0.2">Enterprise Systems (ERP)  <tspan fill="#475569">/</tspan>  Agentic AI &amp; RAG  <tspan fill="#475569">/</tspan>  Full-Stack &amp; Cloud</text>
 
-  <text x="68" y="188" fill="#94A3B8" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="normal">Final-Year Computer &amp; Network Engineering Student (MIAGE / DSI) @ EMSI Casablanca</text>
-</svg>
+  <!-- Divider -->
+  <rect x="68" y="173" width="652" height="1" fill="url(#divider)" />
+
+  <!-- Role -->
+  <text x="68" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="400" letter-spacing="0.2">Final-Year Computer &amp; Network Engineering Student (MIAGE / DSI)  <tspan fill="#475569">@</tspan>  EMSI Casablanca</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyODAwN2U0MC1hMzRiLTQ5NmMtOGM2Yi1lYjg2ZjhlNTJkMGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJAbQuZwyd1tQvitIIHtBvsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3NDFhZTUyZC1lOWYwLTQwZmEtYjk2MC1lYjE0ZDE5ZWNkZjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4kF36bAN/igo14MqkmzDVQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSmx+POZ8D+f023nk3xsYDm2C1cm2qhegRFactC4+fwWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAvjvz+85STLSDp/1u27y7cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOtOJw/ucQ59AjJ5/rzTy9MUID2bczOGyMhYimLBozMSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSI4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI4MDA3ZTQwLWEzNGItNDk2Yy04YzZiLWViODZmOGU1MmQwZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBlN2MyYWIzLTRlNWYtNDFkYi1iYWI2LTgwYzJmMTRlYTQxYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBKbH485nwP5/TbeeTfGxgObYLVybaqF6BEVpy0Lj5/BaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7o6fF2qLe6tttthPqs9mhtQg/i73i7SLsPMbepiT79+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1O9qBc5VN2yb4v2RnKa/pY3YQ0CwcUSJIB7AXAM+TFN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHp0wJnF9Kr+yc7240KfNZ0Ju0tx4rne4oeyYUDIv2LcmCVnRjqoBTfM8hT8B4uU62EnzA/yPhemZX6g5weLSnc=</c2pa:manifest></metadata></svg>
