@@ -1,14 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0F172A,100:1E3A8A&text=Achraf%20AIT%20LAHCEN&fontColor=F8FAFC&fontSize=42&fontAlignY=42&desc=Enterprise%20Systems%20%C2%B7%20Agentic%20AI%20%26%20RAG%20%C2%B7%20Full-Stack%20%26%20Cloud&descAlignY=66&descSize=15&descColor=38BDF8" alt="Achraf AIT LAHCEN" width="100%" />
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=95&lines=Hi%2C+I'm+Achraf+AIT+LAHCEN+%F0%9F%91%8B;Enterprise+Systems+%7C+Agentic+AI+%26+RAG+%7C+Full-Stack+%26+Cloud" alt="Achraf AIT LAHCEN" />
+  </a>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-ait-lahcen-b35aa0197)
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:achrafbenagri28@gmail.com)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/achraal?tab=repositories)
 
 <br/>
+
+<a href="https://www.linkedin.com/in/achraf-ait-lahcen-b35aa0197"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:achrafbenagri28@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/achraal?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -20,12 +23,24 @@ Final-year Computer Engineering student (MIAGE / DSI) at **EMSI Casablanca**.
 
 I design and build **production-oriented software that bridges Enterprise Information Systems and Applied AI**: local LLM / RAG pipelines, MCP-powered agents, ERP integration, and scalable full-stack and mobile applications. My focus is turning complex business workflows into reliable, secure and data-driven solutions.
 
-| | |
-| :--- | :--- |
-| **Currently** | Agentic RAG pipelines, event-driven microservices, document intelligence |
-| **Looking for** | Final-year internship (PFE 2027) in AI engineering and enterprise systems |
-| **Based in** | Casablanca, Morocco |
-| **Languages** | French, English, Arabic |
+<table>
+<tr>
+<td width="160"><b>Currently</b></td>
+<td>Agentic RAG pipelines, event-driven microservices, document intelligence</td>
+</tr>
+<tr>
+<td width="160"><b>Looking for</b></td>
+<td>Final-year internship (PFE 2027) in AI engineering and enterprise systems</td>
+</tr>
+<tr>
+<td width="160"><b>Based in</b></td>
+<td>Casablanca, Morocco</td>
+</tr>
+<tr>
+<td width="160"><b>Languages</b></td>
+<td>French, English, Arabic</td>
+</tr>
+</table>
 
 <br/>
 
@@ -65,8 +80,6 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
 
 <br/>
 
-
-
 ## GitHub Activity
 
 <div align="center">
@@ -92,9 +105,11 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
 
 <i>"The best way to predict the future is to invent it."</i> &nbsp;·&nbsp; Alan Kay
 
-</div>
+<br/>
 
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=80&section=footer" width="100%" /> </div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=80&section=footer" width="100%" alt="" />
+
+</div>
 
 <div align="center">
   <img src="https://i.logos-download.com/114230/31110-a45dfa1ab82fc985b56eec1578d61844.png/Qwen_Logo_full.png?dl" height="60" alt="qwen logo"  />
