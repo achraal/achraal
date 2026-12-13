@@ -110,6 +110,8 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img width="6" />
   <img src="https://www.oceanxtech.com/wp-content/uploads/2025/01/paddle-paddle-logo-rwd.png.rendition.intel_.web_.480.270.png" height="60" alt="paddlepaddle logo"  />
   <img width="12" />
+  <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/cline-ai-icon.png" height="75" alt="cline logo"  />
+  <img width="6" />
   <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1641740033666/3ZZGlgI9h.png" height="75" alt="beautifulsoup logo"  />
   <img width="6" />
   <img src="https://images.refero.design/favicon/spline.design/d474ea8f-6bbc-4483-bfca-7e1939a7a10b.jpg" height="75" alt="beautifulsoup logo"  />
