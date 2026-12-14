@@ -100,8 +100,6 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img width="12" />
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/OpenID_logo.svg/1280px-OpenID_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="OIDC logo"  />
   <img width="12" />
-  <!-- <img src="" height="60" alt=" logo"  />
-  <img width="12" /> -->
   <img src="https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png" height="60" alt="httpx logo"  />
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/IBM_granite_2_cubes_logo.svg/960px-IBM_granite_2_cubes_logo.svg.png" height="60" alt="granite logo"  />
@@ -109,6 +107,10 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img src="https://repository-images.githubusercontent.com/156939672/37b1cb00-864b-11eb-8220-76153935f7da" height="60" alt="onnxruntime logo"  />
   <img width="6" />
   <img src="https://www.oceanxtech.com/wp-content/uploads/2025/01/paddle-paddle-logo-rwd.png.rendition.intel_.web_.480.270.png" height="60" alt="paddlepaddle logo"  />
+  <img width="12" />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/WebAssembly_Logo.svg/3840px-WebAssembly_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="webassembly logo"  />
+  <img width="12" /> 
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rust_programming_language_black_logo.svg/1280px-Rust_programming_language_black_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="rust logo"  />
   <img width="12" />
   <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/cline-ai-icon.png" height="75" alt="cline logo"  />
   <img width="6" />
