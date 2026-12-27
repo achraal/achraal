@@ -124,6 +124,10 @@ End-to-end APIs, cross-platform apps, identity management and containerized depl
   <img width="12" />
   <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/glmv-color.png" height="60" alt="glm-ocr logo"  />
   <img width="12" />
+  <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/terraform-icon-zp95oytvn5ci8lsub9sbeh.png/terraform-icon-tew8r4clf5ocvoyj0o05j.png" height="60" alt="terraform logo"  />
+  <img width="12" />
+  <img src="https://avatars.githubusercontent.com/u/11860887?s=280&v=4" height="60" alt="zipkin logo"  />
+  <img width="12" />
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Azure_DevOps_icon.svg/3840px-Azure_DevOps_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60" alt="azure devops logo"  />
   <img width="12" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Flyway_logo.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" height="60" alt="flyway logo"  />
